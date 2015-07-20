@@ -1,6 +1,6 @@
 [Netactview](http://netactview.sourceforge.net) is a graphical (GTK) internet/network connections viewer for Linux, similar in functionality with [netstat](http://man7.org/linux/man-pages/man8/netstat.8.html). It is also similar with Windows programs like TcpView or CurrPorts. It's main advantage over netstat is asynchronous data retrieval and display. It can display and refresh large lists of connections fast and easily, including the asynchronously retrieved host name.
 
-[Connections information](Connections_information) displayed. 
+[Connections information](Connections information) displayed. 
 
 [Statistical information](Statistical_information) displayed. 
 
