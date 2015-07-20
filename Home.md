@@ -1,3 +1,7 @@
+This is an alternative read only instance of the [netactview wiki](http://netactview.sourceforge.net/wiki/) from sourceforge. It is kept in sync with the original wiki, but there may be an update delay. While the sourceforge wiki [is down](http://sourceforge.net/blog/sourceforge-infrastructure-and-service-restoration/) (2015-07-20) this is the main documentation for the application.
+
+--------------------------------
+
 [Netactview](http://netactview.sourceforge.net) is a graphical (GTK) internet/network connections viewer for Linux, similar in functionality with [netstat](http://man7.org/linux/man-pages/man8/netstat.8.html). It is also similar with Windows programs like TcpView or CurrPorts. It's main advantage over netstat is asynchronous data retrieval and display. It can display and refresh large lists of connections fast and easily, including the asynchronously retrieved host name.
 
 [Connections information](Connections information) displayed. 
