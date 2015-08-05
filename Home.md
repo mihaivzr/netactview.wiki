@@ -1,4 +1,4 @@
-This is an alternative read only instance of the [netactview wiki](http://netactview.sourceforge.net/wiki/) from sourceforge. It is kept in sync with the original wiki, but there may be an update delay. While the sourceforge wiki [is down](http://sourceforge.net/blog/sourceforge-infrastructure-and-service-restoration/) (2015-07-20) this is the main documentation for the application.
+This is an alternative read only instance of the [netactview wiki](http://netactview.sourceforge.net/wiki/) from sourceforge. It is kept in sync with the original wiki, but there may be an update delay.
 
 --------------------------------
 
